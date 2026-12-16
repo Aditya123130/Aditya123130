@@ -40,3 +40,7 @@ For current review status, see [all my pull requests](https://github.com/search?
 ## Areas of interest
 
 Embedded networking · Wi-Fi and DHCP lifecycle · Firmware correctness · USB/UART protocols · Reliability testing · Benchmark reproducibility
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/aditya-sakhalkar-1114503a8/)
