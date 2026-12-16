@@ -34,7 +34,8 @@ I contribute fixes and reviews across [Zephyr](https://github.com/zephyrproject-
 - **LVGL:** [wait for GPU completion in the render thread](https://github.com/lvgl/lvgl/pull/10965)
 - **SAML:** [remove XML signatures from Redirect-bound messages](https://github.com/crewjam/saml/pull/813)
 - **Raspberry Pi rpi-usb-gadget:** [fix postinst with multiple Serial entries](https://github.com/raspberrypi/rpi-usb-gadget/pull/35)
- For current review status, see [all my pull requests](https://github.com/search?q=is%3Apr+author%3AAditya123130&type=pullrequests).
+
+For current review status, see [all my pull requests](https://github.com/search?q=is%3Apr+author%3AAditya123130&type=pullrequests).
 
 ## Areas of interest
 
